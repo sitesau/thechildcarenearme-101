@@ -1,0 +1,22 @@
+{
+  "wheel_id": 988,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-101",
+  "project": "childcare-centres-australia-signs-you-need-1297d532b6401ae88348",
+  "parent_t1_ref": "thechildcarenearme-150",
+  "node_role": "feeder",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare centres australia signs you need",
+  "intended_url": "http://childcare-centres-australia-signs-you-need-1297d532b6401ae88348.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "6da9a860ea7519c5",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/thechildcarenearme-150/",
+      "anchor": "Childcare Centres Australia: A Practical Family Checklist",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
